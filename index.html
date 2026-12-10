@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkwell & Page — Books & Stories Store</title>
+<meta name="description" content="Buy novels, short stories, children's tales and more. Paperback, ebook and audio editions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo">Inkwell <span>&</span> Page</a>
+    <nav class="links" id="links">
+      <a href="#shop">Shop</a>
+      <a href="#stories">Short Stories</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" id="openCart" aria-label="Open cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img src="img/hero.jpg" alt="Cozy bookstore with warm light" width="1600" height="900">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <p class="eyebrow">Independent bookshop · Online</p>
+    <h1>Find your next<br>unforgettable story.</h1>
+    <p class="lead">Novels, short stories and children's tales — in paperback, ebook and audio. Delivered to your door or your device.</p>
+    <div class="hero-btns">
+      <a href="#shop" class="btn primary">Browse books</a>
+      <a href="#stories" class="btn ghost">Read a free story</a>
+    </div>
+    <ul class="perks">
+      <li>🚚 Free shipping over $35</li>
+      <li>⚡ Instant ebook download</li>
+      <li>↩️ 30-day returns</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap section" id="shop">
+  <div class="sec-head">
+    <h2>The Bookshelf</h2>
+    <p>Hand-picked titles loved by our readers.</p>
+  </div>
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="Search by title or author…" aria-label="Search">
+    <select id="sort" aria-label="Sort">
+      <option value="featured">Featured</option>
+      <option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option>
+      <option value="rating">Top rated</option>
+    </select>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No books match your search.</p>
+</section>
+
+<section class="band" id="stories">
+  <div class="wrap story">
+    <div>
+      <p class="eyebrow dark">Free to read</p>
+      <h2>The Lantern in the Fog</h2>
+      <p class="muted">A short story by Mira Hale · 3 min read</p>
+      <div class="excerpt" id="excerpt">
+        <p>The fog came in from the sea the way it always did — quietly, like a guest who knew the house. By the time Elan reached the old pier, the lamps had become small yellow moons, and the world beyond them was gone.</p>
+        <p>“You’re late,” said a voice from the dark. Beside the last post stood a girl holding a lantern that burned with no flame at all, only a soft light, as if someone had caught a piece of morning and kept it.</p>
+        <p class="more" hidden>“Late for what?” Elan asked. The girl smiled. “For the story,” she said. “It has been waiting for you since you were small. Come — hold the light, and I will show you where it begins.”</p>
+      </div>
+      <button class="btn dark" id="readMore">Continue reading</button>
+      <button class="btn link" id="buyStory">Get the full collection →</button>
+    </div>
+    <div class="story-card">
+      <img src="img/b1.jpg" alt="Story cover" width="300" height="400" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="about">
+  <div class="about">
+    <div class="stat"><strong>1,200+</strong><span>Titles in stock</span></div>
+    <div class="stat"><strong>48k</strong><span>Happy readers</span></div>
+    <div class="stat"><strong>4.8★</strong><span>Average rating</span></div>
+  </div>
+  <div class="about-text">
+    <h2>A small shop with a big love of stories</h2>
+    <p>We started Inkwell & Page because we believe a good book can change a day, or a life. Every title is chosen by a real reader, packed with care, and shipped quickly. Prefer to read on your phone? Every book comes with an instant ebook edition.</p>
+  </div>
+</section>
+
+<section class="wrap section" id="contact">
+  <div class="contact">
+    <div>
+      <h2>Say hello</h2>
+      <p class="muted">Looking for a special title or want to publish with us? Send a message.</p>
+    </div>
+    <form id="contactForm">
+      <input required placeholder="Your name" aria-label="Name">
+      <input required type="email" placeholder="Email address" aria-label="Email">
+      <textarea required rows="4" placeholder="Your message" aria-label="Message"></textarea>
+      <button class="btn primary" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span class="logo sm">Inkwell <span>&</span> Page</span>
+    <span>© <span id="yr"></span> Inkwell & Page. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- Product modal -->
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button class="x" data-close>×</button>
+    <div class="pd" id="pd"></div>
+  </div>
+</div>
+
+<!-- Cart drawer -->
+<div class="drawer-bg" id="drawerBg" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="d-head"><h3>Your Cart</h3><button class="x2" data-close-cart>×</button></div>
+  <div class="d-body" id="cartItems"></div>
+  <div class="d-foot" id="cartFoot">
+    <div class="row"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+    <div class="row small"><span>Shipping</span><span id="shipping">—</span></div>
+    <button class="btn primary full" id="checkout">Checkout</button>
+  </div>
+</aside>
+
+<!-- Checkout modal -->
+<div class="modal" id="co" hidden>
+  <div class="sheet narrow">
+    <button class="x" data-close-co>×</button>
+    <div id="coBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
